@@ -1,0 +1,302 @@
+:root {
+  --bg:          #007979;
+  --accent: #fff;
+  --bg-hover: #018f8f;
+  --bg-green: #007979d6;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Background */
+
+.bg-header{
+    background-color: var(--bg);
+}
+
+.bg-green{
+    background-color: var(--bg-green) !important;
+}
+
+
+.text-green{
+    color: var(--bg) !important;
+}
+
+/* Botones */
+
+.btn-green{
+    background-color: var(--bg) !important;
+    color: var(--accent) !important;
+}
+
+.btn-green:hover{
+    background-color: var(--bg-hover) !important;
+}
+
+.btn-outline-green{
+    background-color: transparent !important;
+    color: var(--bg-hover) !important;
+    border-color: var(--bg-hover) !important;
+}
+
+.btn-outline-green:hover{
+    background-color: var(--bg) !important;
+    color: var(--accent) !important;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 80vh;
+    background-image: linear-gradient(
+                            rgba(0, 0, 0, 0.5),
+                            rgba(0, 0, 0, 0.5)
+                        ),
+                        url("assets/img/hospital.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Beneficios */
+.benefit-card {
+    background: rgba(255, 255, 255, 0.12);
+    border: 0.5px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    padding: 1.25rem 1rem;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.benefit-icon {
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.benefit-icon i {
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.benefit-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.benefit-desc {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.5;
+}
+
+/* Contacto */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 1rem;
+}
+
+.info-icon {
+    width: 36px;
+    height: 36px;
+    background: #e6f4f4;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.info-icon i {
+    font-size: 1.1rem;
+    color: var(--bg);
+}
+
+.info-label {
+    font-size: 0.78rem;
+    color: #6c757d;
+    margin-bottom: 2px;
+}
+
+.info-value {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: #212529;
+}
+
+/*services*/
+
+/* Timeline */
+.timeline {
+    display: flex;
+    flex-direction: column;
+}
+
+.tl-item {
+    display: flex;
+    gap: 20px;
+}
+
+.tl-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tl-num {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--bg);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.tl-line {
+    width: 2px;
+    background-color: #c0e0e0;
+    flex: 1;
+    min-height: 20px;
+    margin: 6px 0;
+}
+
+.tl-content {
+    padding-bottom: 28px;
+}
+
+.tl-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #212529;
+    margin-bottom: 4px;
+}
+
+.tl-desc {
+    font-size: 0.88rem;
+    color: #6c757d;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+
+/* Responsive general */
+@media (max-width: 991px) {
+    .navbar-toggler:focus {
+        box-shadow: none;
+    }
+
+    #navbarNav {
+        background-color: var(--bg);
+        padding: 0.5rem 1rem;
+        border-radius: 0 0 8px 8px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Hero */
+    .hero {
+        min-height: 60vh;
+        padding: 2rem 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero .lead {
+        font-size: 1rem;
+    }
+
+    /* Services / Timeline */
+    .services .mx-5 {
+        margin-left: 1rem !important;
+        margin-right: 1rem !important;
+    }
+
+    .services .p-5 {
+        padding: 2rem 1rem !important;
+    }
+
+    /* Beneficios */
+    .bg-green .mx-5 {
+        margin-left: 1rem !important;
+        margin-right: 1rem !important;
+    }
+
+    .bg-green .p-5 {
+        padding: 2rem 1rem !important;
+    }
+
+    /* Formulario */
+    .formulario .container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    /* Footer */
+    footer.container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 576px) {
+    .hero .mt-4 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    .hero .btn {
+        width: 80%;
+    }
+
+    /* Timeline */
+    .tl-content {
+        padding-bottom: 20px;
+    }
+
+    .tl-title {
+        font-size: 0.95rem;
+    }
+}
